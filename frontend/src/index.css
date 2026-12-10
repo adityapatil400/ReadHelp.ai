@@ -1,0 +1,136 @@
+@import 'pdfjs-dist/web/pdf_viewer.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 239 84% 67%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+}
+
+.word-token {
+  transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+  border-radius: 4px;
+  padding: 0 2px;
+  cursor: pointer;
+}
+
+.word-token:hover {
+  background-color: rgba(99, 102, 241, 0.14);
+  color: #4338ca;
+}
+
+.word-token-active {
+  background-color: #6366f1 !important;
+  color: #ffffff !important;
+  box-shadow: 0 2px 6px rgba(99, 102, 241, 0.35);
+}
+
+.word-token-difficult {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: rgba(139, 92, 246, 0.7);
+  text-underline-offset: 4px;
+  background-color: rgba(139, 92, 246, 0.08);
+}
+
+.word-token-spoken {
+  background-color: #6366f1 !important;
+  color: #ffffff !important;
+  border-radius: 5px;
+  padding: 1px 3px;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.35);
+}
+
+.sentence-active {
+  background-color: rgba(99, 102, 241, 0.09);
+  border-radius: 6px;
+  box-shadow: inset 3px 0 0 #6366f1;
+}
+
+/* Original PDF TextLayer selection & subtle OCR / interaction tuning */
+.pdf-page-container .textLayer {
+  opacity: 1;
+  line-height: 1;
+}
+
+.pdf-page-container .textLayer ::selection {
+  background: rgba(99, 102, 241, 0.28);
+  color: transparent;
+}
+
+.pdf-page-container .ocr-word-span {
+  position: absolute;
+  color: transparent;
+  cursor: text;
+  user-select: text;
+  -webkit-user-select: text;
+  white-space: pre;
+  line-height: 1;
+}
+
+/* Night reading inversion for Dark theme while preserving color hue balance */
+.pdf-dark-page canvas {
+  filter: invert(0.9) hue-rotate(180deg) contrast(0.96);
+}
+
+.pdf-dark-page .textLayer ::selection {
+  background: rgba(129, 140, 248, 0.36);
+}
+
+/* Warm paper softness for Sepia theme */
+.pdf-sepia-page canvas {
+  filter: sepia(0.14) brightness(0.98);
+}
+
+/* Strong WCAG AA visible focus state for keyboard users */
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.6);
+}
+
+/* Standalone macOS desktop window support */
+@media (display-mode: standalone) {
+  .pwa-titlebar-drag {
+    -webkit-app-region: drag;
+  }
+  .pwa-titlebar-no-drag {
+    -webkit-app-region: no-drag;
+  }
+}

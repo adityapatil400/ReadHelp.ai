@@ -1,0 +1,39 @@
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+storage/
+uploads/
+chroma/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/dev-dist/
+dist/
+dev-dist/
+*.tsbuildinfo
+*.log
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
