@@ -14,7 +14,8 @@ An AI-powered English reading and learning companion that preserves the original
 [![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_RAG-F59E0B)](https://www.trychroma.com/)
 [![Groq](https://img.shields.io/badge/Groq-LLM_Inference-F97316)](https://groq.com/)
 
-**Repository:** [https://github.com/adityapatil400/ReadHelp.ai](https://github.com/adityapatil400/ReadHelp.ai)
+**Repository:** [https://github.com/adityapatil400/ReadHelp.ai](https://github.com/adityapatil400/ReadHelp.ai)  
+**Demo Video:** [Watch ReadHelp.ai Demo on Google Drive](https://drive.google.com/drive/folders/1x35ME-8mF7PsxUwniJNyrg6pOJxuFh0G?usp=drive_link)
 
 <p align="center">
   <img src="screenshots/read-mode.png" alt="ReadHelp.ai Read Mode with Original PDF Rendering and AI Dictionary Panel" width="95%" />
@@ -30,7 +31,7 @@ An AI-powered English reading and learning companion that preserves the original
 - [Technology Stack](#technology-stack)
 - [System Architecture](#system-architecture)
 - [How RAG Works](#how-rag-works)
-- [Application Screenshots](#application-screenshots)
+- [Demo Video & Application Screenshots](#application-screenshots)
 - [Installation and Setup](#installation-and-setup)
 - [Environment Variables](#environment-variables)
 - [Usage Guide](#usage-guide)
@@ -224,6 +225,11 @@ Interactive stack explorer and system architecture view inside Settings.
 <p align="center">
   <img src="screenshots/tech-stack.png" alt="ReadHelp.ai Technology Stack" width="95%" />
 </p>
+
+### Demo Video
+Watch the walkthrough of ReadHelp.ai (PDF reading, AI Dictionary, Inline Listening Mode, and Strict PDF-Grounded RAG AI Tutor):
+
+- **Google Drive Demo:** [https://drive.google.com/drive/folders/1x35ME-8mF7PsxUwniJNyrg6pOJxuFh0G?usp=drive_link](https://drive.google.com/drive/folders/1x35ME-8mF7PsxUwniJNyrg6pOJxuFh0G?usp=drive_link)
 
 ---
 
